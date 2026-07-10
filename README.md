@@ -1,6 +1,6 @@
 # My First PR Practice
 
-Wecome to my first GitHub project! 🎉
+Welcome to my first GitHub project! 🎉
 
 This is a small practice repository I created to learn how Git, GitHub,
 and pull requests work.
